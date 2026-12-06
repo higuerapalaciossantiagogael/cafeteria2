@@ -21,7 +21,7 @@
                         <a class="nav-link" href="{{ url('/') }}">Inicio</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Ordenar</a>
+                        <a class="nav-link" href="{{ url('/ordenarProductos') }}">Ordenar</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#">Pedidos</a>
